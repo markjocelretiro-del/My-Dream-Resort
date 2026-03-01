@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dream Resort by Mark Josell P. Retiro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:#f9f9f9;
+color:#333;
+}
+
+/* HERO */
+header{
+background:url('resort1.jpg') center/cover no-repeat;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+header::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:rgba(0,0,0,0.6);
+}
+
+header div{
+position:relative;
+z-index:2;
+}
+
+header h1{
+font-family:'Playfair Display', serif;
+font-size:60px;
+letter-spacing:2px;
+}
+
+header p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* NAV */
+nav{
+background:#111;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:#d4af37;
+text-decoration:none;
+margin:0 20px;
+font-weight:500;
+}
+
+nav a:hover{
+color:white;
+}
+
+/* CONTAINER */
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:80px 0;
+}
+
+.section{
+margin-bottom:80px;
+}
+
+.section h2{
+font-family:'Playfair Display', serif;
+color:#b8860b;
+margin-bottom:25px;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+line-height:1.8;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+margin-bottom:20px;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+color:#d4af37;
+text-align:center;
+padding:30px;
+}
+
+@media(max-width:768px){
+header h1{font-size:40px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>My Dream Resort</h1>
+<p>Luxury Vacation Destination<br>By Mark Josell P. Retiro</p>
+</div>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#rooms">Rooms</a>
+<a href="#amenities">Amenities</a>
+<a href="#location">Location</a>
+</nav>
+
+<div class="container">
+
+<!-- ABOUT -->
+<div class="section" id="about">
+<h2>🌴 Resort Description</h2>
+<div class="card">
+My Dream Resort is a beautifully designed 5-star tropical getaway located in Barangay Poblacion, New Washington, Aklan. 
+Built on a spacious 10,000 square meter property, this two-floor resort offers comfort, luxury, and security in a peaceful environment perfect for vacation, relaxation, and unwinding.
+
+The resort features a total of 25 fully furnished rooms, each equipped with 1 private toilet, bath and kitchen to ensure guest privacy and comfort.
+</div>
+</div>
+
+<!-- PROPERTY DETAILS -->
+<div class="section">
+<h2>🏢 Property Details</h2>
+<div class="card grid">
+<div><strong>Total Land Area:</strong> 10,000 sqm</div>
+<div><strong>Building Floors:</strong> 2 Floors</div>
+<div><strong>Total Rooms:</strong> 25 Rooms</div>
+<div><strong>Dining Area:</strong> 1 Spacious Dining Hall</div>
+<div><strong>Kitchen Area:</strong> 1 Fully Equipped Kitchen</div>
+<div><strong>Parking Area:</strong> Large Secured Parking Space</div>
+</div>
+</div>
+
+<!-- ROOM BREAKDOWN -->
+<div class="section" id="rooms">
+<h2>🛏 Room Distribution</h2>
+<div class="card">
+<ul>
+<li>2 Suite Rooms</li>
+<li>3 Deluxe Rooms</li>
+<li>10 Economy Rooms</li>
+<li>10 Family Rooms</li>
+</ul>
+<br>
+All rooms include:
+<ul>
+<li>1 Private Toilet and Bath</li>
+<li>Comfortable Bedding</li>
+<li>Air-conditioned Rooms</li>
+<li>Modern Interior Design</li>
+</ul>
+</div>
+</div>
+
+<!-- AMENITIES -->
+<div class="section" id="amenities">
+<h2>✨ Amenities & Features</h2>
+<div class="card">
+<ul>
+<li>Large Swimming Pool Area</li>
+<li>Spacious Dining Area</li>
+<li>Fully Functional Kitchen Area</li>
+<li>Large Parking Area</li>
+<li>24/7 Security Guard</li>
+<li>CCTV Camera Surveillance System</li>
+<li>Relaxing Garden & Lounge Spaces</li>
+</ul>
+</div>
+</div>
+
+<!-- GALLERY -->
+<div class="section gallery">
+<h2>📸 Resort Gallery</h2>
+
+<!-- You can add more images below -->
+<img src="resort1.jpg" alt="Resort Exterior">
+<img src="resort2.jpg" alt="Resort Interior">
+<img src="resort3.jpg" alt="Resort View">
+<img src="images/pool.jpg" alt="Swimming Pool">
+<img src="images/restaurant.jpg" alt="Restaurant">
+<img src="images/stairway.jpg" alt="2nd Floor Strairway">
+<img src="images/bar.jpg" alt="Bar Area">
+<img src="images/gamearea.jpg" alt="Recreational Area">
+<img src="images/kids.jpg" alt="Kids Playground">
+<img src="images/room1.jpg" alt="Economy Room">
+<img src="images/room2.jpg" alt="Deluxe Room">
+<img src="images/room3.jpg" alt="Suite Room">
+<img src="images/room4.jpg" alt="Walkin Closet">
+<img src="images/room5.jpg" alt="Shower Room">
+
+<!-- To add more images, copy this line:
+-->
+
+</div>
+
+<!-- LOCATION -->
+<div class="section" id="location">
+<h2>📍 Location</h2>
+<div class="card">
+Barangay Poblacion, New Washington, Aklan<br><br>
+Ideal for family vacations, corporate retreats, reunions, and weekend relaxation away from the busy city life.
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 My Dream Resort | Designed by Mark Josell P. Retiro
+</footer>
+
+</body>
+</html>
